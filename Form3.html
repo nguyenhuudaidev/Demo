@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Khoa Công Nghệ Thông Tin</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .header img {
+      height: 60px;
+      margin-right: 15px;
+    }
+
+    .header h1 {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    .header h2 {
+      font-size: 18px;
+      margin: 0;
+      color: #0072bc;
+    }
+
+    /* Menu ngang */
+    .navbar {
+      background: #f5f5f5;
+      display: flex;
+      justify-content: center;
+      border-top: 1px solid #ccc;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .navbar a {
+      padding: 14px 20px;
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      background: #0072bc;
+      color: #fff;
+    }
+
+    /* Nội dung chính */
+    .container {
+      display: flex;
+      margin: 20px;
+    }
+
+    /* Menu bên trái */
+    .sidebar {
+      width: 220px;
+      border: 1px solid #ccc;
+      padding: 10px;
+    }
+
+    .sidebar h3 {
+      color: #0072bc;
+      margin-top: 0;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 8px;
+      text-decoration: none;
+      color: black;
+      border-bottom: 1px solid #eee;
+    }
+
+    .sidebar a:hover {
+      background: #f0f0f0;
+    }
+
+    /* Tin tức bên phải */
+    .content {
+      flex: 1;
+      margin-left: 20px;
+    }
+
+    .content h3 {
+      margin-top: 0;
+    }
+
+    .news {
+      display: flex;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+
+    .news img {
+      width: 120px;
+      height: 80px;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+
+    .news h4 {
+      margin: 0;
+      color: #0072bc;
+    }
+
+    .news p {
+      margin: 5px 0;
+      color: #333;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header">
+    <img src="logo-k_cntt.png" alt="Logo Khoa CNTT">
+  </div>
+
+  <!-- Menu ngang -->
+    <div class="navbar">
+        <a href="#">HOME</a>
+        <a href="#">GIỚI THIỆU</a>  
+        <a href="#">TUYỂN SINH</a>
+        <a href="#">ĐÀO TẠO</a>
+        <a href="#">NGHIÊN CỨU KHOA HỌC</a>
+        <a href="#">HỢP TÁC</a>
+        <a href="#">SINH VIÊN</a>
+        <a href="#">CỰU SINH VIÊN</a>
+        <a href="#">LIÊN HỆ</a>
+   </div>
+
+  <!-- Nội dung -->
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h3>K. CÔNG NGHỆ THÔNG TIN</h3>
+      <a href="Thongbao.html">Thông báo</a>
+      <a href="Tintuchoatdong.html">Tin tức hoạt động</a>
+      <a href="Daotaodaihoc.html">Đào tạo đại học</a>
+      <a href="Daotaosaudaihoc.html">Đào tạo sau đại học</a>
+      <a href="Nghiencuukhoahoc.html">Nghiên cứu khoa học</a>
+      <a href="Bieumaucuakhoa.html">Biểu mẫu của Khoa</a>
+      <a href="Gopyvoikhoa.html">Góp ý với Khoa</a>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+      <h3>KHOA CNTT - TIN TỨC</h3>
+
+      <div class="news">
+        <img src="image022.jpg" alt="Tin 1">
+        <div>
+          <h4>Hơn 400 sinh viên IT tham gia Ngày hội việc làm “IT JOB FAIR 2021”</h4>
+          <p><small>18/04/2021 13:09</small></p>
+          <p>Sáng ngày 17/04/2021, Khoa Công nghệ thông tin tổ chức Ngày hội việc làm “IT JOB FAIR 2021” tại Trường ĐH Bách khoa, Đà Nẵng.</p>
+        </div>
+      </div>
+
+      <div class="news">
+        <img src="image0224.jpg" alt="Tin 2">
+        <div>
+          <h4>Nguồn nhân lực đáp ứng yêu cầu phát triển Đà Nẵng với trụ cột Công nghiệp – công nghệ cao</h4>
+          <p><small>11/04/2021 20:24</small></p>
+          <p>Trong bối cảnh mới, thành phố Đà Nẵng đã xác định phát triển dựa trên 3 trụ cột...</p>
+        </div>
+      </div>
+
+      <div class="news">
+        <img src="image023.jpg" alt="Tin 3">
+        <div>
+          <h4>CUỘC THI “DUT PROGRAMMING CHALLENGE 2021”</h4>
+          <p><small>03/04/2021 16:31</small></p>
+          <p>Cuộc thi “DUT PROGRAMMING CHALLENGE 2021” đã diễn ra...</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

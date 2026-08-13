@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Thay đổi màu nền</title>
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      text-align:center;
+      padding: 20px;
+      /* background-image: url("anh1.jpg");
+      background-position: center;
+      background-repeat: no-repeat; */
+      height: 100vh;
+      color: black;
+    }
+  </style>
+  <script>
+    function changeColor() {
+      var color = document.getElementById("colorInput").value;
+      document.bgColor = color; 
+    }
+  </script>
+</head>
+<body>
+  <h2>Nhập màu cần đổi:</h2>
+  <input type="text" id="colorInput">
+  <button onclick="changeColor()">OK</button>
+</body>
+</html>

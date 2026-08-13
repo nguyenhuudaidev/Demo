@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Form 2</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+        body 
+        {
+            margin: 0; 
+            font-family: Arial, sans-serif;
+            background: white ; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            height: 110vh; 
+            flex-direction: column; 
+             background-image: url("anh3.jpg"); 
+            background-size: cover;           
+            background-position: center;      
+            background-repeat: no-repeat; 
+        }
+        h3 
+        {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+        form 
+        {
+            background: #fff; 
+            padding: 20px; 
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            max-width: auto;
+            border: 2px solid #222;
+        }      
+        form input[type="submit"], 
+        form input[type="reset"], 
+        form input[type="button"] 
+        {
+            display: inline-block;
+            margin: 5px;
+            padding: 10px 15px;
+            background: white;
+            color: black;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            transition: 0.3s;
+            cursor: pointer;
+            border: 2px solid #222;
+        }
+        form input[type="submit"]:hover,
+        form input[type="reset"]:hover,
+        form input[type="button"]:hover 
+        {
+            background: #1d4ed8;
+            color: white;
+        }
+        form input[type="text"]
+        {
+            width: 90%;
+            padding: 12px;
+            display: block; 
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            border: 2px solid #222;
+        }
+        form textarea
+        {
+            width: 90%;
+            padding: 12px;
+            display: block; 
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 14px;
+            border: 2px solid #222;
+        }
+        table 
+        {
+            margin: auto; 
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <table cellpadding="5">
+            <h3>VÍ DỤ VỀ TẠO FORM</h3> 
+
+            <tr> 
+                <td>Text box:</td>
+                <td><input type="text" name="textbox"></td>
+            </tr>
+            <tr>
+                <td>Text Area:</td>
+                <td><textarea name="textarea" rows="4" cols="30"></textarea></td>
+            </tr>
+            <tr>
+            <td>File box:</td>
+            <td><input type="text" id="filePath" readonly></td>
+            <td>
+                    <input type="file" id="realFile" style="display:none;">
+                     <input type="button" value="Browser" onclick="document.getElementById('realFile').click();">
+                    </td>
+              </tr>
+
+                <script>
+                    const realFile = document.getElementById("realFile");
+                    const filePath = document.getElementById("filePath");
+
+                    realFile.addEventListener("change", function() {
+                        if (realFile.files.length > 0) {
+                            filePath.value = realFile.files[0].name; 
+                        }
+                    });
+                </script>
+
+            <tr>
+                <td><input type="radio" name="radiobtn" value="1"> Radio button </td>
+            </tr>
+            <tr>
+                <td><input type="checkbox" name="checkbx" value="1"> Check box </td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="OK">
+                    <input type="reset" value="Reset">
+                </td>
+            </tr>
+        </table>  
+    </form>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Form 5</title>
+    <style>
+
+        body
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: justify; 
+            font-size: 16px;
+            line-height: 1.5;
+            height: 100vh;
+            background-image: url("anh1.jpg"); 
+            background-size: cover;           
+            background-position: center;      
+            background-repeat: no-repeat;
+            text-align: center;
+        }
+
+        body input[type="text"]
+        {
+            width:80%;
+            padding: 12px;
+            display: inline-block;
+            border: 1px solid black;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div></div>
+    <form name="f1" method="get">
+        <input type="text" name="t1" id="t1" value="" placeholder="Nhấn Tab để chuyển chữ thường thành chữ hoa">
+    </form>
+    
+
+    <script>
+        document.getElementById('t1').addEventListener('blur', function() 
+        {
+            var st = this.value;
+            document.getElementById('t1').value = st.toUpperCase();
+        });
+    </script> 
+</body>
+
+</html>
